@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mind Tricks & Mental Logic</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="background">
+    <canvas id="particleCanvas"></canvas>
+    <div class="nebula"></div>
+    <div class="matrix-layer"></div>
+  </div>
+
+  <div class="ui-shell">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="themeToggle" class="icon-btn" title="Toggle dark/light mode">☀</button>
+        <button id="soundToggle" class="icon-btn" title="Toggle sound effects">🔊</button>
+        <button id="musicToggle" class="icon-btn" title="Toggle ambient music">🎵</button>
+        <button id="fullScreen" class="icon-btn" title="Toggle fullscreen">⛶</button>
+      </div>
+      <div class="topbar-right">
+        <div class="quote-shell">
+          <span id="quoteText">Logic is the key to the illusion.</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="heroSection">
+        <div class="hero-copy">
+          <p class="micro-label">Experiment 42</p>
+          <h1 class="hero-title" id="heroTitle">Mind Reader</h1>
+          <p class="hero-subtitle">Can logic predict your thoughts?</p>
+          <div class="hero-actions">
+            <button id="startButton" class="primary-btn">Enter the Experiment</button>
+          </div>
+          <p class="hero-note">Glowing numbers, mental puzzles, and a hidden secret inside the title.</p>
+          <div class="hero-meta">
+            <span>Futuristic logic</span>
+            <span>Interactive illusions</span>
+            <span>AI mind scan</span>
+          </div>
+        </div>
+
+        <div class="hero-visuals">
+          <div class="floating-symbols">
+            <span>7</span><span>∞</span><span>✦</span><span>8</span><span>?</span><span>π</span><span>3</span><span>∞</span><span>✨</span>
+          </div>
+          <div class="ring-glow"></div>
+        </div>
+      </section>
+
+      </section>
+
+      <section class="games-section hidden" id="gamesSection">
+        <div class="section-head">
+          <div>
+            <p class="section-label">Interactive Lab</p>
+            <h2>Neural Logic Games</h2>
+          </div>
+          <p class="section-description">Open each mind trick and watch the prediction unfold with futuristic animations.</p>
+        </div>
+
+        <div class="cards-grid" id="cardsGrid">
+          <article class="card" data-game="1">
+            <div class="card-header">
+              <span class="card-tag">01</span>
+              <div>
+                <h3>The Number 5 Trick</h3>
+                <p>Follow the algebra and the system will always reveal 5.</p>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-desc">Pick numbers, follow each step, and let the machine complete the pattern.</p>
+              <div class="card-stage" data-step-message="Click to begin"></div>
+              <div class="card-actions">
+                <button class="next-step">Next Step</button>
+              </div>
+              <div class="card-reveal hidden"></div>
+            </div>
+          </article>
+
+          <article class="card" data-game="2">
+            <div class="card-header">
+              <span class="card-tag">02</span>
+              <div>
+                <h3>Age Magic</h3>
+                <p>Think of your age, then let the prediction unfold.</p>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-desc">The trick is in the math, but the reveal feels like telepathy.</p>
+              <div class="card-stage" data-step-message="Click to begin"></div>
+              <div class="card-actions">
+                <button class="next-step">Next Step</button>
+              </div>
+              <div class="card-reveal hidden"></div>
+            </div>
+          </article>
+
+          <article class="card" data-game="3">
+            <div class="card-header">
+              <span class="card-tag">03</span>
+              <div>
+                <h3>Symbol Prediction</h3>
+                <p>Look for the symbol, keep it in mind, and the system will guess it.</p>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-desc">A grid of symbols hides the secret answer.</p>
+              <div class="symbol-grid" id="symbolGrid">
+                <span>★</span><span>☯</span><span>✦</span><span>✧</span><span>❖</span><span>➤</span>
+                <span>☾</span><span>⚡</span><span>✪</span><span>◉</span><span>✶</span><span>❂</span>
+              </div>
+              <div class="card-stage" data-step-message="Click to begin"></div>
+              <div class="card-actions">
+                <button class="next-step">Next Step</button>
+              </div>
+              <div class="card-reveal hidden"></div>
+            </div>
+          </article>
+
+          <article class="card" data-game="4">
+            <div class="card-header">
+              <span class="card-tag">04</span>
+              <div>
+                <h3>Color Mind Trick</h3>
+                <p>Think of a color and a tool. The AI is already predicting the most common answer.</p>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-desc">Most minds land on the same mental image.</p>
+              <div class="card-stage" data-step-message="Click to begin"></div>
+              <div class="card-actions">
+                <button class="next-step">Next Step</button>
+              </div>
+              <div class="card-reveal hidden"></div>
+            </div>
+          </article>
+
+          <article class="card" data-game="5">
+            <div class="card-header">
+              <span class="card-tag">05</span>
+              <div>
+                <h3>Card Prediction</h3>
+                <p>Pick a playing card mentally, then let the illusion name it.</p>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-desc">Shuffle, focus, and feel the prediction lock in.</p>
+              <div class="card-stage" data-step-message="Click to begin"></div>
+              <div class="card-actions">
+                <button class="next-step">Next Step</button>
+              </div>
+              <div class="card-reveal hidden"></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="final-section hidden" id="finalSection">
+        <div class="section-head">
+          <div>
+            <p class="section-label">How It Works</p>
+            <h2>How These Tricks Work</h2>
+          </div>
+          <p class="section-description">Explore the algebra, psychology, and illusion behind every mental logic game.</p>
+        </div>
+
+        <div class="accordion-grid">
+          <div class="accordion-item">
+            <button class="accordion-toggle">Algebra Behind Number Tricks</button>
+            <div class="accordion-panel">
+              <p>The number trick hides a constant in the arithmetic sequence. When you simplify the operations, every valid path leads to 5.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-toggle">Age Prediction Pattern</button>
+            <div class="accordion-panel">
+              <p>The age trick rearranges the equation so the final answer becomes twice your age. The math is fixed, but the reveal feels surprising.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-toggle">Symbol Mapping</button>
+            <div class="accordion-panel">
+              <p>Many symbol games use predictable output groups. By steering the player toward one set, the mind reader can reveal the same symbol.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-toggle">Psychological Patterns</button>
+            <div class="accordion-panel">
+              <p>Colored objects, tools, and cards are influenced by common associations. The most frequent answers often surface first, creating a strong illusion of prediction.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <p>Made with logic and illusion.</p>
+        <p>Social: <span class="footer-tag">@MindReaderAI</span> • <span class="footer-tag">#BrainHack</span></p>
+      </div>
+      <p>Designed with futuristic glassmorphism and neural interaction.</p>
+    </footer>
+  </div>
+
+  <div class="secret-toast hidden" id="secretToast">☑ Secret unlocked: Neural assistant activated.</div>
+  <script src="script.js"></script>
+</body>
+</html>
